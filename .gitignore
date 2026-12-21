@@ -1,0 +1,6 @@
+/phoenix
+/phoenix-asan
+*.dSYM/
+tests/tmp/
+*.phx
+*.tmp
