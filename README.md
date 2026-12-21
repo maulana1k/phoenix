@@ -1,4 +1,4 @@
-**Classification: INTERNAL**
+**Classification: PUBLIC**
 
 # phoenix
 
